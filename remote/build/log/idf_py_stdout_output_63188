@@ -1,0 +1,317 @@
+Command: /home/acleveland/.espressif/python_env/idf6.1_py3.13_env/bin/python /opt/esp/esp-idf/tools/idf_monitor.py -p /dev/ttyACM1 -b 115200 --toolchain-prefix riscv32-esp-elf- --target esp32h2 --revision 0 --decode-panic backtrace /home/acleveland/repo/esp32h2-zigbee-ha-controller/remote/build/light_bulb.elf /home/acleveland/repo/esp32h2-zigbee-ha-controller/remote/build/bootloader/bootloader.elf -m '/home/acleveland/.espressif/python_env/idf6.1_py3.13_env/bin/python' '/opt/esp/esp-idf/tools/idf.py' '-p' '/dev/ttyACM1'
+[0;32mI (111) esp_image: segment 1: paddr=0001e334 vaddr=40800000 sizeESP-ROM:esp32h2-20221101[0m
+Build:Nov  1 2022
+rst:0x15 (USB_UART_HPSYS),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x4080556c
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x408460f0,len:0x1718
+load:0x4083c2d0,len:0x1014
+load:0x4083efd0,len:0x2fec
+entry 0x4083c2da
+[0;32mI (23) boot: ESP-IDF HEAD-HASH-NOTFOUND 2nd stage bootloader[0m
+[0;32mI (23) boot: compile time Dec 25 2025 01:02:00[0m
+[0;32mI (25) boot: chip revision: v0.1[0m
+[0;32mI (25) boot: efuse block revision: v0.3[0m
+[0;32mI (28) boot.esp32h2: SPI Speed      : 64MHz[0m
+[0;32mI (31) boot.esp32h2: SPI Mode       : DIO[0m
+[0;32mI (35) boot.esp32h2: SPI Flash Size : 2MB[0m
+[0;32mI (39) boot: Enabling RNG early entropy source...[0m
+[0;32mI (43) boot: Partition Table:[0m
+[0;32mI (46) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (52) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (59) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (65) boot:  2 factory          factory app      00 00 00010000 000e1000[0m
+[0;32mI (72) boot:  3 zb_storage       Unknown data     01 81 000f1000 00004000[0m
+[0;32mI (78) boot:  4 zb_fct           Unknown data     01 81 000f5000 00000400[0m
+[0;32mI (85) boot: End of partition table[0m
+[0;32mI (88) esp_image: segment 0: paddr=00010020 vaddr=42058020 size=0e30ch ( 58124) map[0m
+[0;32mI (111) esp_image: segment 1: paddr=0001e334 vaddr=40800000 size=01ce4h (  7396) load[0m
+[0;32mI (114) esp_image: segment 2: paddr=00020020 vaddr=42000020 size=55e4ch (351820) map[0m
+[0;32mI (205) esp_image: segment 3: paddr=00075e74 vaddr=40801ce4 size=0aaa4h ( 43684) load[0m
+[0;32mI (218) esp_image: segment 4: paddr=00080920 vaddr=4080c790 size=02638h (  9784) load[0m
+[0;32mI (226) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (227) boot: Disabling RNG early entropy source...[0m
+[0;32mI (237) cpu_start: Unicore app[0m
+[0;32mI (245) cpu_start: GPIO 23 and 24 are used as console UART I/O pins[0m
+[0;32mI (246) cpu_start: Pro cpu start user code[0m
+[0;32mI (247) cpu_start: cpu freq: 96000000 Hz[0m
+[0;32mI (247) app_init: Application information:[0m
+[0;32mI (251) app_init: Project name:     light_bulb[0m
+[0;32mI (255) app_init: App version:      ad815a9-dirty[0m
+[0;32mI (260) app_init: Compile time:     Dec 25 2025 01:01:27[0m
+[0;32mI (265) app_init: ELF file SHA256:  5029c56b2...[0m
+[0;32mI (269) app_init: ESP-IDF:          HEAD-HASH-NOTFOUND[0m
+[0;32mI (274) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (278) efuse_init: Max chip rev:     v1.99 [0m
+[0;32mI (282) efuse_init: Chip rev:         v0.1[0m
+[0;32mI (286) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (292) heap_init: At 40813180 len 0003A200 (232 KiB): RAM[0m
+[0;32mI (297) heap_init: At 4084D380 len 00002B60 (10 KiB): RAM[0m
+[0;32mI (302) heap_init: At 50000000 len 00000FE8 (3 KiB): RTCRAM[0m
+[0;32mI (309) spi_flash: detected chip: gd[0m
+[0;32mI (311) spi_flash: flash io: dio[0m
+[0;33mW (314) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;32mI (326) sleep_gpio: Configure to isolate all GPIO pins in sleep state[0m
+[0;32mI (332) sleep_gpio: Enable automatic switching of GPIO sleep configuration[0m
+[0;32mI (339) main_task: Started on CPU0[0m
+[0;32mI (339) main_task: Calling app_main()[0m
+[0;32mI (339) ESP_ZB_REMOTE: ========================================[0m
+[0;32mI (349) ESP_ZB_REMOTE:   ESP32-H2 Zigbee Remote Control[0m
+[0;32mI (349) ESP_ZB_REMOTE: ========================================[0m
+[0;32mI (359) ESP_ZB_REMOTE: [0m
+[0;32mI (389) phy: phy_version: 323,2, a8ef10c, Aug  1 2025, 17:46:10[0m
+[0;32mI (389) phy: libbtbb version: 4515421, Aug  1 2025, 17:46:22[0m
+[0;32mI (389) ESP_ZB_REMOTE: Created LED endpoint 10[0m
+[0;32mI (389) ESP_ZB_REMOTE: Created Button 1 endpoint 11[0m
+[0;32mI (389) ESP_ZB_REMOTE: Created Button 2 endpoint 12[0m
+[0;32mI (399) ESP_ZB_REMOTE: Created Button 3 endpoint 13[0m
+[0;32mI (409) main_task: Returned from app_main()[0m
+[0;32mI (419) ESP_ZB_REMOTE: ZDO signal: ZDO Config Ready (0x17), status: ESP_FAIL[0m
+[0;32mI (419) ESP_ZB_REMOTE: Initialize Zigbee stack[0m
+[0;32mI (419) LIGHT_DRIVER: Initializing RGB LED strip on GPIO 8[0m
+[0;33mW (419) rmt: channel resolution loss, real=10666666[0m
+[0;32mI (429) LIGHT_DRIVER: Setting RGB LED to OFF (R=0, G=0, B=0)[0m
+[0;32mI (429) ESP_ZB_REMOTE: LED driver initialized[0m
+[0;32mI (439) BUTTON_DRIVER: Configuring Button 1 on GPIO 4[0m
+[0;32mI (439) BUTTON_DRIVER: Configuring Button 2 on GPIO 5[0m
+[0;32mI (449) BUTTON_DRIVER: Configuring Button 3 on GPIO 8[0m
+[0;32mI (449) BUTTON_DRIVER: Button detection task started[0m
+[0;32mI (459) BUTTON_DRIVER: Button driver GPIO initialization complete[0m
+[0;32mI (459) BUTTON_DRIVER: Button driver initialized successfully with 3 buttons[0m
+[0;32mI (469) ESP_ZB_REMOTE: Button driver initialized[0m
+[0;32mI (419) ESP_ZB_REMOTE: Deferred driver initialization successful[0m
+[0;32mI (479) ESP_ZB_REMOTE: Device started up in  factory-reset mode[0m
+[0;32mI (489) ESP_ZB_REMOTE: Start network steering[0m
+[0;32mI (489) ESP_ZB_REMOTE: Button callback registered[0m
+[0;32mI (2739) ESP_ZB_REMOTE: Network steering not successful (status: ESP_FAIL)[0m
+[0;32mI (5999) ESP_ZB_REMOTE: Network steering not successful (status: ESP_FAIL)[0m
+[0;32mI (9259) ESP_ZB_REMOTE: Network steering not successful (status: ESP_FAIL)[0m
+[0;32mI (12519) ESP_ZB_REMOTE: Network steering not successful (status: ESP_FAIL)[0m
+[0;32mI (15779) ESP_ZB_REMOTE: Network steering not successful (status: ESP_FAIL)[0m
+[0;32mI (19039) ESP_ZB_REMOTE: Network steering not successful (status: ESP_FAIL)[0m
+[0;32mI (22299) ESP_ZB_REMOTE: Network steering not successful (status: ESP_FAIL)[0m
+[0;32mI (25559) ESP_ZB_REMOTE: Network steering not successful (status: ESP_FAIL)[0m
+[0;32mI (28819) ESP_ZB_REMOTE: Network steering not successful (status: ESP_FAIL)[0m
+[0;32mI (32079) ESP_ZB_REMOTE: Network steering not successful (status: ESP_FAIL)[0m
+[0;32mI (35339) ESP_ZB_REMOTE: Network steering not successful (status: ESP_FAIL)[0m
+[0;32mI (38599) ESP_ZB_REMOTE: Network steering not successful (status: ESP_FAIL)[0m
+[0;32mI (41859) ESP_ZB_REMOTE: Network steering not successful (status: ESP_FAIL)[0m
+[0;32mI (45119) ESP_ZB_REMOTE: Network steering not successful (status: ESP_FAIL)[0m
+[0;32mI (48379) ESP_ZB_REMOTE: Network steering not successful (status: ESP_FAIL)[0m
+[0;32mI (51639) ESP_ZB_REMOTE: Network steering not successful (status: ESP_FAIL)[0m
+[0;32mI (54899) ESP_ZB_REMOTE: Network steering not successful (status: ESP_FAIL)[0m
+[0;32mI (58159) ESP_ZB_REMOTE: Network steering not successful (status: ESP_FAIL)[0m
+[0;32mI (61419) ESP_ZB_REMOTE: Network steering not successful (status: ESP_FAIL)[0m
+[0;32mI (64679) ESP_ZB_REMOTE: Network steering not successful (status: ESP_FAIL)[0m
+[0;32mI (67939) ESP_ZB_REMOTE: Network steering not successful (status: ESP_FAIL)[0m
+[0;32mI (71199) ESP_ZB_REMOTE: Network steering not successful (status: ESP_FAIL)[0m
+[0;32mI (74459) ESP_ZB_REMOTE: Network steering not successful (status: ESP_FAIL)[0m
+[0;32mI (77719) ESP_ZB_REMOTE: Network steering not successful (status: ESP_FAIL)[0m
+[0;32mI (80979) ESP_ZB_REMOTE: Network steering not successful (status: ESP_FAIL)[0m
+[0;32mI (84239) ESP_ZB_REMOTE: Network steering not successful (status: ESP_FAIL)[0m
+[0;32mI (87499) ESP_ZB_REMOTE: Network steering not successful (status: ESP_FAIL)[0m
+[0;32mI (90759) ESP_ZB_REMOTE: Network steering not successful (status: ESP_FAIL)[0m
+[0;32mI (94019) ESP_ZB_REMOTE: Network steering not successful (status: ESP_FAIL)[0m
+[0;32mI (97279) ESP_ZB_REMOTE: Network steering not successful (status: ESP_FAIL)[0m
+[0;32mI (100539) ESP_ZB_REMOTE: Network steering not successful (status: ESP_FAIL)[0m
+[0;32mI (103799) ESP_ZB_REMOTE: Network steering not successful (status: ESP_FAIL)[0m
+[0;32mI (107059) ESP_ZB_REMOTE: Network steering not successful (status: ESP_FAIL)[0m
+[0;32mI (110319) ESP_ZB_REMOTE: Network steering not successful (status: ESP_FAIL)[0m
+[0;32mI (113579) ESP_ZB_REMOTE: Network steering not successful (status: ESP_FAIL)[0m
+[0;32mI (116839) ESP_ZB_REMOTE: Network steering not successful (status: ESP_FAIL)[0m
+[0;32mI (120099) ESP_ZB_REMOTE: Network steering not successful (status: ESP_FAIL)[0m
+[0;32mI (123359) ESP_ZB_REMOTE: Network steering not successful (status: ESP_FAIL)[0m
+[0;32mI (126619) ESP_ZB_REMOTE: Network steering not successful (status: ESP_FAIL)[0m
+[0;32mI (129879) ESP_ZB_REMOTE: Network steering not successful (status: ESP_FAIL)[0m
+[0;32mI (133139) ESP_ZB_REMOTE: Network steering not successful (status: ESP_FAIL)[0m
+[0;32mI (136399) ESP_ZB_REMOTE: Network steering not successful (status: ESP_FAIL)[0m
+[0;32mI (139659) ESP_ZB_REMOTE: Network steering not successful (status: ESP_FAIL)[0m
+[0;32mI (142919) ESP_ZB_REMOTE: Network steering not successful (status: ESP_FAIL)[0m
+[0;32mI (146179) ESP_ZB_REMOTE: Network steering not successful (status: ESP_FAIL)[0m
+[0;32mI (149439) ESP_ZB_REMOTE: Network steering not successful (status: ESP_FAIL)[0m
+[0;32mI (152699) ESP_ZB_REMOTE: Network steering not successful (status: ESP_FAIL)[0m
+[0;32mI (155959) ESP_ZB_REMOTE: Network steering not successful (status: ESP_FAIL)[0m
+[0;32mI (159219) ESP_ZB_REMOTE: Network steering not successful (status: ESP_FAIL)[0m
+[0;32mI (162479) ESP_ZB_REMOTE: Network steering not successful (status: ESP_FAIL)[0m
+[0;32mI (165739) ESP_ZB_REMOTE: Network steering not successful (status: ESP_FAIL)[0m
+[0;32mI (168999) ESP_ZB_REMOTE: Network steering not successful (status: ESP_FAIL)[0m
+[0;32mI (172259) ESP_ZB_REMOTE: Network steering not successful (status: ESP_FAIL)[0m
+[0;32mI (175519) ESP_ZB_REMOTE: Network steering not successful (status: ESP_FAIL)[0m
+[0;32mI (178779) ESP_ZB_REMOTE: Network steering not successful (status: ESP_FAIL)[0m
+[0;32mI (182039) ESP_ZB_REMOTE: Network steering not successful (status: ESP_FAIL)[0m
+[0;32mI (185299) ESP_ZB_REMOTE: Network steering not successful (status: ESP_FAIL)[0m
+[0;32mI (188559) ESP_ZB_REMOTE: Network steering not successful (status: ESP_FAIL)[0m
+[0;32mI (191819) ESP_ZB_REMOTE: Network steering not successful (status: ESP_FAIL)[0m
+[0;32mI (195079) ESP_ZB_REMOTE: Network steering not successful (status: ESP_FAIL)[0m
+[0;32mI (198339) ESP_ZB_REMOTE: Network steering not successful (status: ESP_FAIL)[0m
+[0;32mI (201599) ESP_ZB_REMOTE: Network steering not successful (status: ESP_FAIL)[0m
+[0;32mI (204859) ESP_ZB_REMOTE: Network steering not successful (status: ESP_FAIL)[0m
+[0;32mI (208119) ESP_ZB_REMOTE: Network steering not successful (status: ESP_FAIL)[0m
+[0;32mI (211379) ESP_ZB_REMOTE: Network steering not successful (status: ESP_FAIL)[0m
+[0;32mI (214639) ESP_ZB_REMOTE: Network steering not successful (status: ESP_FAIL)[0m
+[0;33mW (222039) ESP_ZB_REMOTE: Receive Zigbee action(0x1005) callback[0m
+[0;32mI (226279) ESP_ZB_REMOTE: ZDO signal: ZDO Leave (0x3), status: ESP_OK[0m
+[0;32mI (228669) LIGHT_DRIVER: Initializing RGB LED strip on GPIO 8[0m
+[0;33mW (228669) rmt: channel resolution loss, real=10666666[0m
+[0;33mW (228669) rmt: GPIO 8 is not usable, maybe conflict with others[0m
+[0;32mI (228679) LIGHT_DRIVER: Setting RGB LED to OFF (R=0, G=0, B=0)[0m
+[0;32mI (228679) BUTTON_DRIVER: Button interrupt received on GPIO 8 (Button 3)[0m
+[0;32mI (228689) BUTTON_DRIVER: Treating interrupt as button press for Button 3[0m
+[0;32mI (228699) ESP_ZB_REMOTE: LED driver initialized[0m
+[0;32mI (228699) BUTTON_DRIVER: Configuring Button 1 on GPIO 4[0m
+[0;32mI (228709) BUTTON_DRIVER: Configuring Button 2 on GPIO 5[0m
+[0;32mI (228709) BUTTON_DRIVER: Configuring Button 3 on GPIO 8[0m
+[0;32mI (228719) BUTTON_DRIVER: Button detection task started[0m
+[1;31mE (228719) gpio: gpio_install_isr_service(533): GPIO isr service already installed[0m
+[1;31mE (228729) BUTTON_DRIVER: Failed to install GPIO ISR service: ESP_ERR_INVALID_STATE[0m
+[1;31mE (228739) BUTTON_DRIVER: Button driver initialization failed[0m
+[1;31mE (228739) ESP_ZB_REMOTE: deferred_driver_init(57): Failed to initialize button driver[0m
+[0;32mI (228669) ESP_ZB_REMOTE: Deferred driver initialization failed[0m
+[0;32mI (228749) ESP_ZB_REMOTE: Device started up in non factory-reset mode[0m
+[0;32mI (228759) ESP_ZB_REMOTE: Device rebooted - rejoining network[0m
+[0;32mI (228769) ESP_ZB_REMOTE: Button callback registered[0m
+[0;32mI (231169) LIGHT_DRIVER: Initializing RGB LED strip on GPIO 8[0m
+[1;31mE (231179) rmt: rmt_tx_register_to_group(169): no free tx channels[0m
+[1;31mE (231179) rmt: rmt_new_tx_channel(287): register channel failed[0m
+[1;31mE (231179) led_strip_rmt: led_strip_new_rmt_device(154): create RMT TX channel failed[0m
+ESP_ERROR_CHECK failed: esp_err_t 0x105 (ESP_ERR_NOT_FOUND) at 0x4200d858
+file: "./main/light_driver.c" line 64
+func: light_driver_init
+expression: led_strip_new_rmt_device(&led_strip_conf, &rmt_conf, &s_led_strip)
+
+abort() was called at PC 0x408075f9 on core 0
+Core  0 register dump:
+MEPC    : 0x40807644  RA      : 0x40807602  SP      : 0x4084eda0  GP      : 0x4080cf94  
+TP      : 0x4084f000  T0      : 0x37363534  T1      : 0x7271706f  T2      : 0x33323130  
+S0/FP   : 0x00000004  S1      : 0x4084ee04  A0      : 0x4084edcc  A1      : 0x4084ee02  
+A2      : 0x00000000  A3      : 0x4084edf9  A4      : 0x00000001  A5      : 0x40813000  
+A6      : 0x00000000  A7      : 0x76757473  S2      : 0x00000000  S3      : 0x7fffffff  
+S4      : 0x0dc2c255  S5      : 0x00000000  S6      : 0x000186a0  S7      : 0xfffffffe  
+S8      : 0x00000000  S9      : 0x00000000  S10     : 0x0000004f  S11     : 0x00000000  
+T3      : 0x6e6d6c6b  T4      : 0x6a696867  T5      : 0x66656463  T6      : 0x62613938  
+MSTATUS : 0x00001881  MTVEC   : 0x40800001  MCAUSE  : 0x00000002  MTVAL   : 0x00000000  
+MHARTID : 0x00000000  
+
+add symbol table from file "/home/acleveland/repo/esp32h2-zigbee-ha-controller/remote/build/bootloader/bootloader.elf"
+panic_abort (details=details@entry=0x4084edcc "abort() was called at PC 0x408075f9 on core 0") at /opt/esp/esp-idf/components/esp_system/panic.c:473
+473	    asm("unimp");   // should be an invalid operation on RISC-V targets
+#0  panic_abort (details=details@entry=0x4084edcc "abort() was called at PC 0x408075f9 on core 0") at /opt/esp/esp-idf/components/esp_system/panic.c:473
+#1  0x40807602 in esp_system_abort (details=details@entry=0x4084edcc "abort() was called at PC 0x408075f9 on core 0") at /opt/esp/esp-idf/components/esp_system/port/esp_system_chip.c:87
+#2  0x40806d24 in abort () at /opt/esp/esp-idf/components/esp_libc/src/abort.c:38
+#3  0x408075fc in _esp_error_check_failed (rc=<optimized out>, file=file@entry=0x4205bca0 "", line=line@entry=64, function=function@entry=0x42063c54 <__func__.0> "", expression=expression@entry=0x4205bd0c "") at /opt/esp/esp-idf/components/esp_system/esp_err.c:49
+#4  0x4200d85c in light_driver_init (power=power@entry=false) at /home/acleveland/repo/esp32h2-zigbee-ha-controller/remote/main/light_driver.c:64
+#5  0x4200c84c in deferred_driver_init () at /home/acleveland/repo/esp32h2-zigbee-ha-controller/remote/main/esp_zb_remote.c:47
+#6  0x4200d02a in esp_zb_app_signal_handler (signal_struct=<optimized out>) at /home/acleveland/repo/esp32h2-zigbee-ha-controller/remote/main/esp_zb_remote.c:144
+#7  0x42010046 in zboss_signal_handler ()
+Backtrace stopped: previous frame inner to this frame (corrupt stack?)
+
+
+
+ELF file SHA256: 5029c56b2
+
+Rebooting...
+ESP-ROM:esp32h2-20221101
+Build:Nov  1 2022
+rst:0xc (SW_CPU),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x400031b6
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x408460f0,len:0x1718
+load:0x4083c2d0,len:0x1014
+load:0x4083efd0,len:0x2fec
+entry 0x4083c2da
+[0;32mI (22) boot: ESP-IDF HEAD-HASH-NOTFOUND 2nd stage bootloader[0m
+[0;32mI (23) boot: compile time Dec 25 2025 01:02:00[0m
+[0;32mI (24) boot: chip revision: v0.1[0m
+[0;32mI (25) boot: efuse block revision: v0.3[0m
+[0;32mI (27) boot.esp32h2: SPI Speed      : 64MHz[0m
+[0;32mI (30) boot.esp32h2: SPI Mode       : DIO[0m
+[0;32mI (34) boot.esp32h2: SPI Flash Size : 2MB[0m
+[0;32mI (38) boot: Enabling RNG early entropy source...[0m
+[0;32mI (43) boot: Partition Table:[0m
+[0;32mI (45) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (51) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (58) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (64) boot:  2 factory          factory app      00 00 00010000 000e1000[0m
+[0;32mI (71) boot:  3 zb_storage       Unknown data     01 81 000f1000 00004000[0m
+[0;32mI (77) boot:  4 zb_fct           Unknown data     01 81 000f5000 00000400[0m
+[0;32mI (84) boot: End of partition table[0m
+[0;32mI (87) esp_image: segment 0: paddr=00010020 vaddr=42058020 size=0e30ch ( 58124) map[0m
+[0;32mI (118) esp_image: segment 1: paddr=0001e334 vaddr=40800000 size=01ce4h (  7396) load[0m
+[0;32mI (124) esp_image: segment 2: paddr=00020020 vaddr=42000020 size=55e4ch (351820) map[0m
+[0;32mI (266) esp_image: segment 3: paddr=00075e74 vaddr=40801ce4 size=0aaa4h ( 43684) load[0m
+[0;32mI (288) esp_image: segment 4: paddr=00080920 vaddr=4080c790 size=02638h (  9784) load[0m
+[0;32mI (302) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (303) boot: Disabling RNG early entropy source...[0m
+[0;32mI (312) cpu_start: Unicore app[0m
+[0;32mI (321) cpu_start: GPIO 23 and 24 are used as console UART I/O pins[0m
+[0;32mI (322) cpu_start: Pro cpu start user code[0m
+[0;32mI (323) cpu_start: cpu freq: 96000000 Hz[0m
+[0;32mI (324) app_init: Application information:[0m
+[0;32mI (327) app_init: Project name:     light_bulb[0m
+[0;32mI (332) app_init: App version:      ad815a9-dirty[0m
+[0;32mI (336) app_init: Compile time:     Dec 25 2025 01:01:27[0m
+[0;32mI (341) app_init: ELF file SHA256:  5029c56b2...[0m
+[0;32mI (345) app_init: ESP-IDF:          HEAD-HASH-NOTFOUND[0m
+[0;32mI (350) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (354) efuse_init: Max chip rev:     v1.99 [0m
+[0;32mI (358) efuse_init: Chip rev:         v0.1[0m
+[0;32mI (362) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (368) heap_init: At 40813180 len 0003A200 (232 KiB): RAM[0m
+[0;32mI (373) heap_init: At 4084D380 len 00002B60 (10 KiB): RAM[0m
+[0;32mI (378) heap_init: At 50000000 len 00000FE8 (3 KiB): RTCRAM[0m
+[0;32mI (385) spi_flash: detected chip: gd[0m
+[0;32mI (387) spi_flash: flash io: dio[0m
+[0;33mW (390) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;32mI (403) sleep_gpio: Configure to isolate all GPIO pins in sleep state[0m
+[0;32mI (409) sleep_gpio: Enable automatic switching of GPIO sleep configuration[0m
+[0;32mI (416) main_task: Started on CPU0[0m
+[0;32mI (416) main_task: Calling app_main()[0m
+[0;32mI (416) ESP_ZB_REMOTE: ========================================[0m
+[0;32mI (426) ESP_ZB_REMOTE:   ESP32-H2 Zigbee Remote Control[0m
+[0;32mI (426) ESP_ZB_REMOTE: ========================================[0m
+[0;32mI (436) ESP_ZB_REMOTE: [0m
+[0;32mI (456) phy: phy_version: 323,2, a8ef10c, Aug  1 2025, 17:46:10[0m
+[0;32mI (456) phy: libbtbb version: 4515421, Aug  1 2025, 17:46:22[0m
+[0;32mI (456) ESP_ZB_REMOTE: Created LED endpoint 10[0m
+[0;32mI (466) ESP_ZB_REMOTE: Created Button 1 endpoint 11[0m
+[0;32mI (466) ESP_ZB_REMOTE: Created Button 2 endpoint 12[0m
+[0;32mI (466) ESP_ZB_REMOTE: Created Button 3 endpoint 13[0m
+[0;32mI (496) main_task: Returned from app_main()[0m
+[0;32mI (506) ESP_ZB_REMOTE: ZDO signal: ZDO Config Ready (0x17), status: ESP_FAIL[0m
+[0;32mI (506) ESP_ZB_REMOTE: Initialize Zigbee stack[0m
+[0;32mI (18106) LIGHT_DRIVER: Initializing RGB LED strip on GPIO 8[0m
+[0;33mW (18106) rmt: channel resolution loss, real=10666666[0m
+[0;32mI (18106) LIGHT_DRIVER: Setting RGB LED to OFF (R=0, G=0, B=0)[0m
+[0;32mI (18106) ESP_ZB_REMOTE: LED driver initialized[0m
+[0;32mI (18116) BUTTON_DRIVER: Configuring Button 1 on GPIO 4[0m
+[0;32mI (18116) BUTTON_DRIVER: Configuring Button 2 on GPIO 5[0m
+[0;32mI (18126) BUTTON_DRIVER: Configuring Button 3 on GPIO 8[0m
+[0;32mI (18126) BUTTON_DRIVER: Button detection task started[0m
+[0;32mI (18136) BUTTON_DRIVER: Button driver GPIO initialization complete[0m
+[0;32mI (18136) BUTTON_DRIVER: Button driver initialized successfully with 3 buttons[0m
+[0;32mI (18146) ESP_ZB_REMOTE: Button driver initialized[0m
+[0;32mI (18106) ESP_ZB_REMOTE: Deferred driver initialization successful[0m
+[0;32mI (18156) ESP_ZB_REMOTE: Device started up in non factory-reset mode[0m
+[0;32mI (18166) ESP_ZB_REMOTE: Device rebooted - rejoining network[0m
+[0;32mI (18166) ESP_ZB_REMOTE: Button callback registered[0m
+[0;32mI (40686) LIGHT_DRIVER: Initializing RGB LED strip on GPIO 8[0m
+[0;33mW (40696) rmt: channel resolution loss, real=10666666[0m
+[0;33mW (40696) rmt: GPIO 8 is not usable, maybe conflict with others[0m
+[0;32mI (40696) LIGHT_DRIVER: Setting RGB LED to OFF (R=0, G=0, B=0)[0m
+[0;32mI (40706) BUTTON_DRIVER: Button interrupt received on GPIO 8 (Button 3)[0m
+[0;32mI (40706) BUTTON_DRIVER: Treating interrupt as button press for Button 3[0m
+[0;32mI (40716) ESP_ZB_REMOTE: LED driver initialized[0m
+[0;32mI (40716) BUTTON_DRIVER: Configuring Button 1 on GPIO 4[0m
+[0;32mI (40726) BUTTON_DRIVER: Configuring Button 2 on GPIO 5[0m
+[0;32mI (40726) BUTTON_DRIVER: Configuring Button 3 on GPIO 8[0m
+[0;32mI (40736) BUTTON_DRIVER: Button detection task started[0m
+[1;31mE (40736) gpio: gpio_install_isr_service(533): GPIO isr service already installed[0m
+[1;31mE (40746) BUTTON_DRIVER: Failed to install GPIO ISR service: ESP_ERR_INVALID_STATE[0m
+[1;31mE (40756) BUTTON_DRIVER: Button driver initialization failed[0m
+[1;31mE (40756) ESP_ZB_REMOTE: deferred_driver_init(57): Failed to initialize button driver[0m
+[0;32mI (40686) ESP_ZB_REMOTE: Deferred driver initialization failed[0m
+[0;32mI (40776) ESP_ZB_REMOTE: Device started up in non factory-reset mode[0m
+[0;32mI (40776) ESP_ZB_REMOTE: Device rebooted - rejoining network[0m
+[0;32mI (40786) ESP_ZB_REMOTE: Button callback registered[0m

@@ -1,0 +1,23 @@
+Command: /home/acleveland/.espressif/python_env/idf6.1_py3.13_env/bin/python -m esptool -p /dev/ttyACM1 -b 460800 --before default-reset --after hard-reset --chip esp32h2 erase-flash
+esptool v5.2.dev1
+Serial port /dev/ttyACM1:
+Connecting...
+[1A[2K[1A[2KConnected to ESP32-H2 on /dev/ttyACM1:
+Chip type:          ESP32-H2 (revision v0.1)
+Features:           BT 5 (LE), IEEE802.15.4, Single Core, 96MHz
+Crystal frequency:  32MHz
+USB mode:           USB-Serial/JTAG
+MAC:                74:4d:bd:ff:fe:66:00:ca
+BASE MAC:           74:4d:bd:66:00:ca
+MAC_EXT:            ff:fe
+
+Uploading stub flasher...
+Running stub flasher...
+[1A[2K[1A[2KStub flasher running.
+Changing baud rate to 460800...
+Changed.
+
+Erasing flash memory (this may take a while)...
+[1A[2KFlash memory erased successfully in 1.1 seconds.
+
+Hard resetting via RTS pin...

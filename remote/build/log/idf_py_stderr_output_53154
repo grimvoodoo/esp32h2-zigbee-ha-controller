@@ -1,0 +1,20 @@
+Command: cmake -G Ninja -B /home/acleveland/repo/esp32h2-zigbee-ha-controller/remote/build -DPYTHON_DEPS_CHECKED=1 -DPYTHON=/home/acleveland/.espressif/python_env/idf6.1_py3.13_env/bin/python -DESP_PLATFORM=1 -DCCACHE_ENABLE=False /home/acleveland/repo/esp32h2-zigbee-ha-controller/remote
+fatal: not a git repository (or any of the parent directories): .git
+Configuration Report                                                                                           
+ ───────────────────────────────────────────────────────────────────────────────────────────────────────────── 
+   Parser Version: 1                                                                                           
+   Verbosity: default                                                                                          
+   Defaults policy: sdkconfig                                                                                  
+   Status: Finished with notifications                                                                         
+                                                                                                               
+  Disabled Symbols/Choices With User-Set Value                                                                 
+   ─────────────────────────────────────────────────────────────────────────────────────────────────────────   
+    * PARTITION_TABLE_FILENAME (defined at                                                                     
+    /opt/esp/esp-idf/components/partition_table/Kconfig.projbuild:137) with user-set value partitions.csv      
+    from /tmp/kconfgen_tmpj0qpmi94                                                                             
+   ─────────────────────────────────────────────────────────────────────────────────────────────────────────   
+ ───────────────────────────────────────────────────────────────────────────────────────────────────────────── 
+fatal: not a git repository (or any of the parent directories): .git
+-ad815a9-1.6.4-2025-12-25 01:01:24 UTC
+fatal: not a git repository (or any of the parent directories): .git
+fatal: not a git repository: /opt/esp/esp-idf/components/openthread/openthread/../../../.git/modules/components/openthread/openthread

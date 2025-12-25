@@ -1,0 +1,20 @@
+Command: ninja all
+fatal: not a git repository (or any of the parent directories): .git
+Configuration Report                                                                                           
+ ───────────────────────────────────────────────────────────────────────────────────────────────────────────── 
+   Parser Version: 1                                                                                           
+   Verbosity: default                                                                                          
+   Defaults policy: sdkconfig                                                                                  
+   Status: Finished with notifications                                                                         
+                                                                                                               
+  Disabled Symbols/Choices With User-Set Value                                                                 
+   ─────────────────────────────────────────────────────────────────────────────────────────────────────────   
+    * PARTITION_TABLE_FILENAME (defined at                                                                     
+    /opt/esp/esp-idf/components/partition_table/Kconfig.projbuild:137) with user-set value partitions.csv      
+    from /tmp/kconfgen_tmp7rrvei9f                                                                             
+   ─────────────────────────────────────────────────────────────────────────────────────────────────────────   
+ ───────────────────────────────────────────────────────────────────────────────────────────────────────────── 
+fatal: not a git repository (or any of the parent directories): .git
+-ad815a9-1.6.4-2025-12-25 01:33:32 UTC
+fatal: not a git repository (or any of the parent directories): .git
+fatal: not a git repository: /opt/esp/esp-idf/components/openthread/openthread/../../../.git/modules/components/openthread/openthread

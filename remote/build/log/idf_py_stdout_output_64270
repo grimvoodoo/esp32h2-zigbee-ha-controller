@@ -1,0 +1,26 @@
+Command: ninja all
+[1/10] Building C object esp-idf/main/CMakeFiles/__idf_main.dir/light_driver.c.obj
+[2/10] Performing build step for 'bootloader'
+[1/1] cd /home/acleveland/repo/esp32h2-zigbee-ha-controller/remote/build/bootloader && /home/acleveland/.espressif/python_env/idf6.1_py3.13_env/bin/python /opt/esp/esp-idf/components/partition_table/check_sizes.py --offset 0x8000 bootloader 0x0 /home/acleveland/repo/esp32h2-zigbee-ha-controller/remote/build/bootloader/bootloader.bin
+Bootloader binary size 0x5770 bytes. 0x2890 bytes (32%) free.
+[3/10] No install step for 'bootloader'
+[4/10] Building C object esp-idf/main/CMakeFiles/__idf_main.dir/button_driver.c.obj
+/home/acleveland/repo/esp32h2-zigbee-ha-controller/remote/main/button_driver.c: In function 'button_detection_task':
+/home/acleveland/repo/esp32h2-zigbee-ha-controller/remote/main/button_driver.c:52:10: warning: variable 'event_active' set but not used [-Wunused-but-set-variable]
+   52 |     bool event_active = false;
+      |          ^~~~~~~~~~~~
+/home/acleveland/repo/esp32h2-zigbee-ha-controller/remote/main/button_driver.c:51:20: warning: variable 'button_state' set but not used [-Wunused-but-set-variable]
+   51 |     button_state_t button_state = BUTTON_IDLE;
+      |                    ^~~~~~~~~~~~
+[5/10] Completed 'bootloader'
+[6/10] Linking C static library esp-idf/main/libmain.a
+[7/10] Generating esp-idf/esp_system/ld/sections.ld
+[8/10] Linking CXX executable light_bulb.elf
+[9/10] Generating binary image from built executable
+esptool v5.2.dev1
+Creating ESP32H2 image...
+Merged 2 ELF sections.
+Successfully created ESP32H2 image.
+Generated /home/acleveland/repo/esp32h2-zigbee-ha-controller/remote/build/light_bulb.bin
+[10/10] cd /home/acleveland/repo/esp32h2-zigbee-ha-controller/remote/build && /home/acleveland/.espressif/python_env/idf6.1_py3.13_env/bin/python /opt/esp/esp-idf/components/partition_table/check_sizes.py --offset 0x8000 partition --type app /home/acleveland/repo/esp32h2-zigbee-ha-controller/remote/build/partition_table/partition-table.bin /home/acleveland/repo/esp32h2-zigbee-ha-controller/remote/build/light_bulb.bin
+light_bulb.bin binary size 0x6e000 bytes. Smallest app partition is 0xe1000 bytes. 0x73000 bytes (51%) free.

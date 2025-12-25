@@ -1,0 +1,13 @@
+# Target labels
+ bootloader
+# Source files and their labels
+/home/acleveland/repo/esp32h2-zigbee-ha-controller/remote/build/CMakeFiles/bootloader
+/home/acleveland/repo/esp32h2-zigbee-ha-controller/remote/build/CMakeFiles/bootloader.rule
+/home/acleveland/repo/esp32h2-zigbee-ha-controller/remote/build/CMakeFiles/bootloader-complete.rule
+/home/acleveland/repo/esp32h2-zigbee-ha-controller/remote/build/bootloader-prefix/src/bootloader-stamp/bootloader-build.rule
+/home/acleveland/repo/esp32h2-zigbee-ha-controller/remote/build/bootloader-prefix/src/bootloader-stamp/bootloader-configure.rule
+/home/acleveland/repo/esp32h2-zigbee-ha-controller/remote/build/bootloader-prefix/src/bootloader-stamp/bootloader-download.rule
+/home/acleveland/repo/esp32h2-zigbee-ha-controller/remote/build/bootloader-prefix/src/bootloader-stamp/bootloader-install.rule
+/home/acleveland/repo/esp32h2-zigbee-ha-controller/remote/build/bootloader-prefix/src/bootloader-stamp/bootloader-mkdir.rule
+/home/acleveland/repo/esp32h2-zigbee-ha-controller/remote/build/bootloader-prefix/src/bootloader-stamp/bootloader-patch.rule
+/home/acleveland/repo/esp32h2-zigbee-ha-controller/remote/build/bootloader-prefix/src/bootloader-stamp/bootloader-update.rule

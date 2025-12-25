@@ -1,0 +1,2 @@
+source /home/acleveland/repo/esp32h2-zigbee-ha-controller/remote/build/bootloader/gdbinit/symbols
+source /home/acleveland/repo/esp32h2-zigbee-ha-controller/remote/build/bootloader/gdbinit/connect

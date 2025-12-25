@@ -1,0 +1,11 @@
+Command: /home/acleveland/.espressif/python_env/idf6.1_py3.13_env/bin/python /opt/esp/esp-idf/tools/idf_monitor.py -p /dev/ttyACM1 -b 115200 --toolchain-prefix riscv32-esp-elf- --target esp32h2 --revision 0 --decode-panic backtrace /home/acleveland/repo/esp32h2-zigbee-ha-controller/remote/build/light_bulb.elf /home/acleveland/repo/esp32h2-zigbee-ha-controller/remote/build/bootloader/bootloader.elf -m '/home/acleveland/.espressif/python_env/idf6.1_py3.13_env/bin/python' '/opt/esp/esp-idf/tools/idf.py' '-p' '/dev/ttyACM1'
+[0;33m--- esp-idf-monitor 1.8.0 on /dev/ttyACM1 115200[0m
+[0;33m--- Quit: Ctrl+] | Menu: Ctrl+T | Help: Ctrl+T followed by Ctrl+H[0m
+[0m--- 0x4200bb8e: [0;33mset_global_fd_sets[0m[0m at [0;32m/opt/esp/esp-idf/components/vfs/vfs_calls.c[0m[0m:[1;31m495[0m
+[0m--- 0x4083c2d0: [0;33mesp_bootloader_get_description[0m[0m at [0;32m/opt/esp/esp-idf/components/esp_bootloader_format/esp_bootloader_desc.c[0m[0m:[1;31m40[0m
+[0m--- 0x4083efd0: [0;33mesp_flash_encryption_enabled[0m[0m at [0;32m/opt/esp/esp-idf/components/bootloader_support/src/flash_encrypt.c[0m[0m:[1;31m93[0m
+[0m--- 0x4083c2da: [0;33mcall_start_cpu0[0m[0m at [0;32m/opt/esp/esp-idf/components/bootloader/subproject/main/bootloader_start.c[0m[0m:[1;31m27[0m
+[1;31m--- Error: device reports readiness to read but returned no data (device disconnected or multiple access on port?)[0m
+[0;33m--- Waiting for the device to reconnect[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m[0m
+[0;33m--- Warning: Writing to serial is timing out. Please make sure that your application supports an interactive console and that you have picked the correct console for serial communication.[0m
+[0m

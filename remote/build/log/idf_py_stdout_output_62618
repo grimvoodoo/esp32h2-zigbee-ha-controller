@@ -1,0 +1,95 @@
+Command: /home/acleveland/.espressif/python_env/idf6.1_py3.13_env/bin/python /opt/esp/esp-idf/tools/idf_monitor.py -p /dev/ttyACM1 -b 115200 --toolchain-prefix riscv32-esp-elf- --target esp32h2 --revision 0 --decode-panic backtrace /home/acleveland/repo/esp32h2-zigbee-ha-controller/remote/build/light_bulb.elf /home/acleveland/repo/esp32h2-zigbee-ha-controller/remote/build/bootloader/bootloader.elf -m '/home/acleveland/.espressif/python_env/idf6.1_py3.13_env/bin/python' '/opt/esp/esp-idf/tools/idf.py' '-p' '/dev/ttyACM1'
+PSYS),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x4080556c
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x408460f0,len:0x1718
+load:0x4083c2d0,len:0x1014
+load:0x4083efd0,len:0x2fec
+entry 0x4083c2da
+[0;32mI (28) boot: ESP-IDF HEAD-HASH-NOTFOUND 2nd stage bootloader[0m
+[0;32mI (28) boot: compile time Dec 25 2025 01:02:00[0m
+[0;32mI (30) boot: chip revision: v0.1[0m
+[0;32mI (30) boot: efuse block revision: v0.3[0m
+[0;32mI (33) boot.esp32h2: SPI Speed      : 64MHz[0m
+[0;32mI (36) boot.esp32h2: SPI Mode       : DIO[0m
+[0;32mI (40) boot.esp32h2: SPI Flash Size : 2MB[0m
+[0;32mI (44) boot: Enabling RNG early entropy source...[0m
+[0;32mI (48) boot: Partition Table:[0m
+[0;32mI (51) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (57) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (64) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (70) boot:  2 factory          factory app      00 00 00010000 000e1000[0m
+[0;32mI (77) boot:  3 zb_storage       Unknown data     01 81 000f1000 00004000[0m
+[0;32mI (83) boot:  4 zb_fct           Unknown data     01 81 000f5000 00000400[0m
+[0;32mI (90) boot: End of partition table[0m
+[0;32mI (93) esp_image: segment 0: paddr=00010020 vaddr=42058020 size=0e30ch ( 58124) map[0m
+[0;32mI (116) esp_image: segment 1: paddr=0001e334 vaddr=40800000 size=01ce4h (  7396) load[0m
+[0;32mI (119) esp_image: segment 2: paddr=00020020 vaddr=42000020 size=55e4ch (351820) map[0m
+[0;32mI (210) esp_image: segment 3: paddr=00075e74 vaddr=40801ce4 size=0aaa4h ( 43684) load[0m
+[0;32mI (223) esp_image: segment 4: paddr=00080920 vaddr=4080c790 size=02638h (  9784) load[0m
+[0;32mI (231) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (232) boot: Disabling RNG early entropy source...[0m
+[0;32mI (242) cpu_start: Unicore app[0m
+[0;32mI (250) cpu_start: GPIO 23 and 24 are used as console UART I/O pins[0m
+[0;32mI (251) cpu_start: Pro cpu start user code[0m
+[0;32mI (252) cpu_start: cpu freq: 96000000 Hz[0m
+[0;32mI (252) app_init: Application information:[0m
+[0;32mI (256) app_init: Project name:     light_bulb[0m
+[0;32mI (260) app_init: App version:      ad815a9-dirty[0m
+[0;32mI (265) app_init: Compile time:     Dec 25 2025 01:01:27[0m
+[0;32mI (270) app_init: ELF file SHA256:  5029c56b2...[0m
+[0;32mI (274) app_init: ESP-IDF:          HEAD-HASH-NOTFOUND[0m
+[0;32mI (279) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (283) efuse_init: Max chip rev:     v1.99 [0m
+[0;32mI (287) efuse_init: Chip rev:         v0.1[0m
+[0;32mI (291) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (297) heap_init: At 40813180 len 0003A200 (232 KiB): RAM[0m
+[0;32mI (302) heap_init: At 4084D380 len 00002B60 (10 KiB): RAM[0m
+[0;32mI (307) heap_init: At 50000000 len 00000FE8 (3 KiB): RTCRAM[0m
+[0;32mI (314) spi_flash: detected chip: gd[0m
+[0;32mI (316) spi_flash: flash io: dio[0m
+[0;33mW (319) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;32mI (331) sleep_gpio: Configure to isolate all GPIO pins in sleep state[0m
+[0;32mI (337) sleep_gpio: Enable automatic switching of GPIO sleep configuration[0m
+[0;32mI (345) main_task: Started on CPU0[0m
+[0;32mI (345) main_task: Calling app_main()[0m
+[0;32mI (345) ESP_ZB_REMOTE: ========================================[0m
+[0;32mI (355) ESP_ZB_REMOTE:   ESP32-H2 Zigbee Remote Control[0m
+[0;32mI (355) ESP_ZB_REMOTE: ========================================[0m
+[0;32mI (365) ESP_ZB_REMOTE: [0m
+[0;32mI (395) phy: phy_version: 323,2, a8ef10c, Aug  1 2025, 17:46:10[0m
+[0;32mI (395) phy: libbtbb version: 4515421, Aug  1 2025, 17:46:22[0m
+[0;32mI (395) ESP_ZB_REMOTE: Created LED endpoint 10[0m
+[0;32mI (395) ESP_ZB_REMOTE: Created Button 1 endpoint 11[0m
+[0;32mI (395) ESP_ZB_REMOTE: Created Button 2 endpoint 12[0m
+[0;32mI (405) ESP_ZB_REMOTE: Created Button 3 endpoint 13[0m
+[0;32mI (425) main_task: Returned from app_main()[0m
+[0;32mI (435) ESP_ZB_REMOTE: ZDO signal: ZDO Config Ready (0x17), status: ESP_FAIL[0m
+[0;32mI (435) ESP_ZB_REMOTE: Initialize Zigbee stack[0m
+[0;32mI (2835) LIGHT_DRIVER: Initializing RGB LED strip on GPIO 8[0m
+[0;33mW (2835) rmt: channel resolution loss, real=10666666[0m
+[0;32mI (2835) LIGHT_DRIVER: Setting RGB LED to OFF (R=0, G=0, B=0)[0m
+[0;32mI (2845) ESP_ZB_REMOTE: LED driver initialized[0m
+[0;32mI (2845) BUTTON_DRIVER: Configuring Button 1 on GPIO 4[0m
+[0;32mI (2855) BUTTON_DRIVER: Configuring Button 2 on GPIO 5[0m
+[0;32mI (2855) BUTTON_DRIVER: Configuring Button 3 on GPIO 8[0m
+[0;32mI (2865) BUTTON_DRIVER: Button detection task started[0m
+[0;32mI (2865) BUTTON_DRIVER: Button driver GPIO initialization complete[0m
+[0;32mI (2875) BUTTON_DRIVER: Button driver initialized successfully with 3 buttons[0m
+[0;32mI (2875) ESP_ZB_REMOTE: Button driver initialized[0m
+[0;32mI (2835) ESP_ZB_REMOTE: Deferred driver initialization successful[0m
+[0;32mI (2885) ESP_ZB_REMOTE: Device started up in non factory-reset mode[0m
+[0;32mI (2895) ESP_ZB_REMOTE: Device rebooted - rejoining network[0m
+[0;32mI (2895) ESP_ZB_REMOTE: Button callback registered[0m
+[0;32mI (2915) ESP_ZB_REMOTE: Joined network successfully![0m
+[0;32mI (2915) ESP_ZB_REMOTE:   Extended PAN ID: e1:56:18:f0:22:fe:45:ea[0m
+[0;32mI (2915) ESP_ZB_REMOTE:   PAN ID: 0x399b[0m
+[0;32mI (2915) ESP_ZB_REMOTE:   Channel: 11[0m
+[0;32mI (2925) ESP_ZB_REMOTE:   Short Address: 0xf9df[0m
+[0;32mI (2925) ESP_ZB_REMOTE: [0m
+[0;32mI (2925) ESP_ZB_REMOTE: Remote control ready! Press buttons to control Home Assistant[0m
+[0;32mI (2935) ESP_ZB_REMOTE:   - Button 1 (GPIO 4) -> Endpoint 11[0m
+[0;32mI (2945) ESP_ZB_REMOTE:   - Button 2 (GPIO 5) -> Endpoint 12[0m
+[0;32mI (2945) ESP_ZB_REMOTE:   - Button 3 (GPIO 8) -> Endpoint 13[0m
+[0;32mI (2955) ESP_ZB_REMOTE:   - Status LED (GPIO 8) <- Endpoint 10 (controllable from HA)[0m

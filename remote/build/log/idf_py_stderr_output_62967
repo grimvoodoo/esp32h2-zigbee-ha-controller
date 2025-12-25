@@ -1,0 +1,1 @@
+Command: /home/acleveland/.espressif/python_env/idf6.1_py3.13_env/bin/python -m esptool -p /dev/ttyACM1 -b 460800 --before default-reset --after hard-reset --chip esp32h2 erase-flash
